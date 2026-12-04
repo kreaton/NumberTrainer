@@ -96,6 +96,10 @@ The project is in `src/NumberTrainer/`; the paths below are relative to it.
 - Settings are not remembered between visits.
 - The iOS handling follows Safari's rules but has not yet been tried on a real iPhone or iPad.
 
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md) for what changed in each deployed version. It is rebuilt from the commit history after every deploy (`.github/workflows/changelog.yml`).
+
 ## License & Authorship
 
 This project is distributed under the terms of the [MIT License](LICENSE).
